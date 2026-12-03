@@ -1,0 +1,1 @@
+{"description":"The Apology After the Wrong Fix — one-line apology for make.fun","license":"MIT","main":"main.ts","name":"apology-fix","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
